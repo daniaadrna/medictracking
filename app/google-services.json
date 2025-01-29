@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "955134931739",
+    "project_id": "medictracking",
+    "storage_bucket": "medictracking.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955134931739:android:26badd54cb98bf5e5819be",
+        "android_client_info": {
+          "package_name": "com.example.medictracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE_KIhYLDbpm8KpSIZuXmQFeerl9a0auc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

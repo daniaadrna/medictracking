@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MedicTracking</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="sign_up2">Sign Up</string>
+    <string name="already_an_user_login">Already an user? Login</string>
+    <string name="get_current_location">Get Current Location</string>
+    <string name="welcome">WELCOME TO MEDICTRACKING</string>
+    <string name="menu">menu</string>
+    <string name="navigation_drawer_open">Open Drawer</string>
+    <string name="navigation_drawer_close">Close Drawer</string>
+    <string name="google_maps_key">AIzaSyAzcrRVt_xw_4NHORyy0wFgQqv7Qn1Qz9Q</string>
+</resources>
