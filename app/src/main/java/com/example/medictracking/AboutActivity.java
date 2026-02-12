@@ -86,7 +86,7 @@ public class AboutActivity extends AppCompatActivity implements NavigationView.O
     }
 
     public void openGitHubLink(View view) {
-        String url = "https://github.com/daniaadriana5B/ZakatEaseApp";
+        String url = "https://github.com/daniaadriana5B/MedicTracking.git";
         Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
         startActivity(intent);
     }
